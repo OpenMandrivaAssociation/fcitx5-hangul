@@ -1,6 +1,6 @@
 Summary:	Hangul (Korean IM) plugin for fcitx5
 Name:		fcitx5-hangul
-Version:	5.1.10
+Version:	5.1.11
 Release:	1
 Source0:	https://github.com/fcitx/fcitx5-hangul/archive/refs/tags/%{version}.tar.gz
 URL:		https://github.com/fcitx/fcitx5-hangul
